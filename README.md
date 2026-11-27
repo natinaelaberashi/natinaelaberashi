@@ -1,6 +1,6 @@
 # Natinael Abera Shibeshi
 
-**Financial Services & Business Operations | Data Analytics | SQL | Python | Business Intelligence**
+**Financial Services & Business Analytics | Banking & Payments | Financial Operations | Data Analytics**
 
 📍 Warsaw, Poland
 
@@ -12,13 +12,20 @@ My professional background includes experience with Euronet and Concentrix, wher
 
 Through my academic studies, certifications and practical portfolio projects, I am developing technical capabilities in SQL, Python, data analysis, business intelligence and analytical reporting.
 
-## Areas of Interest
+## Career focus — where I can contribute
 
-- Financial Services & Payment Operations
-- Data Analytics & Business Intelligence
-- SQL, Python & Data Visualisation
-- Risk Analytics & Transaction Monitoring
-- Business Analysis & Process Improvement
+**Primary direction: Financial Services & Business Analytics**, with a focus on **banking, payments and financial operations**.
+
+I am interested in roles such as **Financial Operations Analyst, Payment Operations Analyst, Banking Operations Analyst, Business / Operations Analyst, Reporting Analyst, Financial Data Analyst**, and **Transaction Monitoring or Risk Operations Analyst**.
+
+My background is in payment-related customer operations; banking analytics, risk and business intelligence are areas where I am continuing to develop. I welcome **professional positions, graduate programmes and internships** suited to my experience and skills.
+
+## Skills and areas of interest
+
+- Financial services, payment operations and transaction processes
+- Business analysis, data quality, KPI reporting and process improvement
+- Microsoft Excel, SQL, developing Python and Power BI skills
+- Business intelligence, financial data analysis and risk analytics as development areas
 
 ## Selected Projects
 
